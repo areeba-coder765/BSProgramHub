@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Login - BS Progress Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-section">
+                <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=60&h=60&fit=crop" alt="Logo" class="logo">
+                <div class="logo-text">
+                    <h1>BS Progress Hub</h1>
+                    <p>Academic Management System</p>
+                </div>
+            </div>
+            
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="departments.html" class="nav-link"><i class="fas fa-building"></i> Departments</a></li>
+                    <li><a href="outline.html" class="nav-link"><i class="fas fa-book"></i> Subject Outline</a></li>
+                    <li><a href="login.html" class="nav-link btn-login active"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+                </ul>
+            </nav>
+            
+            <button class="mobile-menu-btn" onclick="toggleMenu()">☰</button>
+        </div>
+    </header>
+
+    <!-- Login Section -->
+    <section class="login-page-section">
+        <div class="login-container">
+            <div class="login-card">
+                <div class="login-header">
+                    <i class="fas fa-user-graduate"></i>
+                    <h3>Student Login</h3>
+                    <p>Enter your credentials to access dashboard</p>
+                </div>
+                
+                <form id="loginForm" onsubmit="handleLogin(event)">
+                    <div class="form-group">
+                        <label><i class="fas fa-building"></i> Select Department</label>
+                        <select id="department" required>
+                            <option value="">-- Select Department --</option>
+                            <option value="CS">BS Computer Science</option>
+                            <option value="English">BS English</option>
+                            <option value="Zoology">BS Zoology</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label><i class="fas fa-user"></i> Student Name</label>
+                        <input type="text" id="studentName" placeholder="Enter Your Full Name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label><i class="fas fa-id-card"></i> Roll Number</label>
+                        <input type="text" id="rollNumber" placeholder="Enter Roll Number" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label><i class="fas fa-lock"></i> Password</label>
+                        <input type="password" id="password" placeholder="Enter Password" required>
+                    </div>
+                    
+                    <button type="submit" class="btn-login-submit">
+                        <i class="fas fa-sign-in-alt"></i> Login to Dashboard
+                    </button>
+                </form>
+                
+                <div class="login-footer">
+                    <p>Need help? <a href="#">Contact Support</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=50&h=50&fit=crop" alt="Logo">
+                    <h3>BS Progress Hub</h3>
+                </div>
+                <p>Academic Management System for BS Programs</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="departments.html">Departments</a></li>
+                    <li><a href="login.html">Login</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <ul>
+                    <li><i class="fas fa-phone"></i> +92 300 1234567</li>
+                    <li><i class="fas fa-envelope"></i> info@bsprogresshub.edu</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 BS Progress Hub. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

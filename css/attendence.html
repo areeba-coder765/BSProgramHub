@@ -1,0 +1,191 @@
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Attendance - BS Progress Hub</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<!-- Header -->
+<header class="main-header">
+    <div class="header-container">
+        <div class="logo-section">
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=60&h=60&fit=crop" alt="Logo" class="logo">
+            <div class="logo-text">
+                <h1>BS Progress Hub</h1>
+                <p>Academic Management System</p>
+            </div>
+        </div>
+        
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="departments.html" class="nav-link"><i class="fas fa-building"></i> Departments</a></li>
+                <li><a href="attendance.html" class="nav-link active"><i class="fas fa-clipboard-check"></i> Attendance</a></li>
+                <li><a href="outline.html" class="nav-link"><i class="fas fa-book"></i> Subject Outline</a></li>
+                <li><a href="login.html" class="nav-link btn-login"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+            </ul>
+        </nav>
+        
+        <button class="mobile-menu-btn" onclick="toggleMenu()">☰</button>
+    </div>
+</header>
+
+<!-- Page Hero -->
+<section class="page-hero-section">
+    <div class="page-hero-content">
+        <h1><i class="fas fa-clipboard-check"></i> Online Attendance</h1>
+        <p>Track your daily attendance for all 8 semesters</p>
+    </div>
+</section>
+
+<!-- Attendance Public Section -->
+<section class="attendance-public-section">
+    <div class="attendance-public-container">
+        
+        <!-- Info Card -->
+        <div class="attendance-info-card">
+            <div class="info-card-icon">
+                <i class="fas fa-clipboard-check"></i>
+            </div>
+            <h3>Track Your Attendance</h3>
+            <p>Login to view your detailed attendance record for all 8 semesters and all subjects.</p>
+            
+            <ul class="feature-list">
+                <li><i class="fas fa-check-circle"></i> Real-time attendance tracking</li>
+                <li><i class="fas fa-check-circle"></i> 8 Semesters attendance records</li>
+                <li><i class="fas fa-check-circle"></i> Monthly attendance reports</li>
+                <li><i class="fas fa-check-circle"></i> Low attendance alerts</li>
+                <li><i class="fas fa-check-circle"></i> Percentage calculation</li>
+                <li><i class="fas fa-check-circle"></i> Subject-wise breakdown</li>
+            </ul>
+            
+            <a href="login.html" class="btn-attendance-login">
+                <i class="fas fa-sign-in-alt"></i> Login to View Attendance
+            </a>
+        </div>
+        
+        <!-- Guidelines Card -->
+        <div class="attendance-stats-preview">
+            <h3><i class="fas fa-info-circle"></i> Attendance Guidelines</h3>
+            
+            <div class="guideline-item">
+                <span class="guideline-label">Minimum Required</span>
+                <span class="guideline-value">75%</span>
+            </div>
+            
+            <div class="guideline-item">
+                <span class="guideline-label">Good Standing</span>
+                <span class="guideline-value">85%+</span>
+            </div>
+            
+            <div class="guideline-item">
+                <span class="guideline-label">Warning Level</span>
+                <span class="guideline-value">Below 65%</span>
+            </div>
+            
+            <div class="guideline-item">
+                <span class="guideline-label">Allowed Absences</span>
+                <span class="guideline-value">25%</span>
+            </div>
+            
+            <div class="guideline-note">
+                <p><i class="fas fa-exclamation-triangle"></i> Students with less than 75% attendance may not be allowed to sit in final exams.</p>
+            </div>
+        </div>
+        
+    </div>
+</section>
+
+<!-- Department Attendance Preview -->
+<section class="dept-attendance-section">
+    <h2 class="section-title">Department Attendance Overview</h2>
+    
+    <div class="dept-attendance-grid">
+        
+        <!-- CS -->
+        <div class="dept-attendance-card">
+            <div class="dept-attendance-header">
+                <i class="fas fa-laptop-code"></i>
+                <h3>BS Computer Science</h3>
+            </div>
+            <div class="dept-attendance-body">
+                <p>8 Semesters | 24 Subjects</p>
+                <ul>
+                    <li><i class="fas fa-check"></i> Programming Fundamentals</li>
+                    <li><i class="fas fa-check"></i> Data Structures</li>
+                    <li><i class="fas fa-check"></i> Database Systems</li>
+                    <li><i class="fas fa-check"></i> Web Development</li>
+                </ul>
+                <a href="cs-department.html" class="btn-dept-attendance">View Details</a>
+            </div>
+        </div>
+        
+        <!-- English -->
+        <div class="dept-attendance-card">
+            <div class="dept-attendance-header">
+                <i class="fas fa-book"></i>
+                <h3>BS English</h3>
+            </div>
+            <div class="dept-attendance-body">
+                <p>8 Semesters | 20 Subjects</p>
+                <ul>
+                    <li><i class="fas fa-check"></i> English Literature</li>
+                    <li><i class="fas fa-check"></i> Linguistics</li>
+                    <li><i class="fas fa-check"></i> Creative Writing</li>
+                    <li><i class="fas fa-check"></i> Communication Skills</li>
+                </ul>
+                <a href="english-department.html" class="btn-dept-attendance">View Details</a>
+            </div>
+        </div>
+        
+        <!-- Zoology -->
+        <div class="dept-attendance-card">
+            <div class="dept-attendance-header">
+                <i class="fas fa-paw"></i>
+                <h3>BS Zoology</h3>
+            </div>
+            <div class="dept-attendance-body">
+                <p>8 Semesters | 22 Subjects</p>
+                <ul>
+                    <li><i class="fas fa-check"></i> Animal Behavior</li>
+                    <li><i class="fas fa-check"></i> Genetics</li>
+                    <li><i class="fas fa-check"></i> Ecology</li>
+                    <li><i class="fas fa-check"></i> Biochemistry</li>
+                </ul>
+                <a href="zoology-department.html" class="btn-dept-attendance">View Details</a>
+            </div>
+        </div>
+        
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="main-footer">
+    <div class="footer-container">
+        <div class="footer-section">
+            <div class="footer-logo">
+                <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=50&h=50&fit=crop" alt="Logo">
+                <h3>BS Progress Hub</h3>
+            </div>
+            <p>Academic Management System for BS Programs (4 Years / 8 Semesters)</p>
+        </div>
+        <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="departments.html">Departments</a></li>
+                <li><a href="attendance.html">Attendance</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Contact Us</h4>
+            <ul>
+                <li><i class="fas fa-map-marker-alt"></i> Aspire College</li>
+                <li><i class="fas fa-phone"></i> +92 300 1234567</li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2024 BS Progress Hub. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>

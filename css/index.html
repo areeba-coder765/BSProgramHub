@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BS Progress Hub - Academic Management System</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-section">
+                <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=60&h=60&fit=crop" alt="Logo" class="logo">
+                <div class="logo-text">
+                    <h1>BS Progress Hub</h1>
+                    <p>Academic Management System</p>
+                </div>
+            </div>
+            
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" class="nav-link active"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="departments.html" class="nav-link"><i class="fas fa-building"></i> Departments</a></li>
+                    <li><a href="outline.html" class="nav-link"><i class="fas fa-book"></i> Subject Outline</a></li>
+                    <li><a href="login.html" class="nav-link btn-login"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+                </ul>
+            </nav>
+            
+            <button class="mobile-menu-btn" onclick="toggleMenu()">☰</button>
+        </div>
+    </header>
+
+    <!-- Hero Section with Background Image -->
+    <section class="hero-section" style="background-image: url('https://images.unsplash.com/photo-1562774053-701939374585?w=1920&h=1080&fit=crop');">
+        <div class="hero-content">
+            <h1>Welcome to BS Progress Hub</h1>
+            <p>Track Your Academic Progress, Attendance & Performance</p>
+            
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">3</span>
+                    <span class="stat-label">Departments</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">500+</span>
+                    <span class="stat-label">Students</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">24</span>
+                    <span class="stat-label">Semesters</span>
+                </div>
+            </div>
+            
+            <a href="login.html" class="btn-hero-login">
+                <i class="fas fa-user-graduate"></i> Student Login
+            </a>
+        </div>
+    </section>
+
+    <!-- Quick Access Section -->
+    <section class="quick-access-section">
+        <h2 class="section-title">Quick Access</h2>
+        <div class="quick-grid">
+            <a href="departments.html" class="quick-card">
+                <i class="fas fa-building"></i>
+                <h3>Departments</h3>
+                <p>View all departments</p>
+            </a>
+            <a href="outline.html" class="quick-card">
+                <i class="fas fa-book"></i>
+                <h3>Subject Outline</h3>
+                <p>8 Semesters per department</p>
+            </a>
+            <a href="attendance.html" class="quick-card">
+                <i class="fas fa-clipboard-check"></i>
+                <h3>Attendance</h3>
+                <p>Track your attendance</p>
+            </a>
+            <a href="login.html" class="quick-card">
+                <i class="fas fa-bell"></i>
+                <h3>Notifications</h3>
+                <p>Latest announcements</p>
+            </a>
+        </div>
+    </section>
+
+    <!-- Departments Preview -->
+    <section class="departments-section">
+        <h2 class="section-title">Our Departments</h2>
+        <div class="departments-grid">
+            
+            <!-- CS Department -->
+            <div class="department-card">
+                <div class="dept-img">
+                    <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400&h=250&fit=crop" alt="Computer Science">
+                    <span class="dept-badge">BS Computer Science</span>
+                </div>
+                <div class="dept-content">
+                    <h3><i class="fas fa-laptop-code"></i> BS Computer Science</h3>
+                    <p>Programming, Algorithms, AI, Web Development, Database Systems & more</p>
+                    <div class="dept-info">
+                        <span><i class="fas fa-user-tie"></i> Dr. Ahmad Khan</span>
+                        <span><i class="fas fa-user-graduate"></i> 150+ Students</span>
+                    </div>
+                    <a href="cs-department.html" class="btn-dept">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- English Department -->
+            <div class="department-card">
+                <div class="dept-img">
+                    <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=400&h=250&fit=crop" alt="English">
+                    <span class="dept-badge">BS English</span>
+                </div>
+                <div class="dept-content">
+                    <h3><i class="fas fa-book"></i> BS English</h3>
+                    <p>Literature, Linguistics, Creative Writing, Communication Skills & more</p>
+                    <div class="dept-info">
+                        <span><i class="fas fa-user-tie"></i> Prof. Sarah Malik</span>
+                        <span><i class="fas fa-user-graduate"></i> 120+ Students</span>
+                    </div>
+                    <a href="english-department.html" class="btn-dept">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Zoology Department -->
+            <div class="department-card">
+                <div class="dept-img">
+                    <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=400&h=250&fit=crop" alt="Zoology">
+                    <span class="dept-badge">BS Zoology</span>
+                </div>
+                <div class="dept-content">
+                    <h3><i class="fas fa-paw"></i> BS Zoology</h3>
+                    <p>Animal Behavior, Genetics, Ecology, Biochemistry & more</p>
+                    <div class="dept-info">
+                        <span><i class="fas fa-user-tie"></i> Dr. Muhammad Ali</span>
+                        <span><i class="fas fa-user-graduate"></i> 100+ Students</span>
+                    </div>
+                    <a href="zoology-department.html" class="btn-dept">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Login CTA Section -->
+    <section class="login-cta-section">
+        <div class="cta-content">
+            <h2><i class="fas fa-graduation-cap"></i> Already a Student?</h2>
+            <p>Login to access your personal dashboard with 8 semesters attendance & performance</p>
+            <a href="login.html" class="btn-cta-login">
+                <i class="fas fa-sign-in-alt"></i> Student Login
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=50&h=50&fit=crop" alt="Logo">
+                    <h3>BS Progress Hub</h3>
+                </div>
+                <p>Academic Management System for BS Programs (4 Years / 8 Semesters)</p>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h4><i class="fas fa-link"></i> Quick Links</h4>
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="departments.html"><i class="fas fa-building"></i> Departments</a></li>
+                    <li><a href="outline.html"><i class="fas fa-book"></i> Subject Outline</a></li>
+                    <li><a href="attendance.html"><i class="fas fa-clipboard-check"></i> Attendance</a></li>
+                    <li><a href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4><i class="fas fa-building"></i> Departments</h4>
+                <ul>
+                    <li><a href="cs-department.html"><i class="fas fa-laptop-code"></i> BS Computer Science</a></li>
+                    <li><a href="english-department.html"><i class="fas fa-book"></i> BS English</a></li>
+                    <li><a href="zoology-department.html"><i class="fas fa-paw"></i> BS Zoology</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4><i class="fas fa-address-card"></i> Contact Us</h4>
+                <ul>
+                    <li><i class="fas fa-map-marker-alt"></i> Aspire College, Main Campus</li>
+                    <li><i class="fas fa-phone"></i> +92 300 1234567</li>
+                    <li><i class="fas fa-envelope"></i> info@bsprogresshub.edu</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 BS Progress Hub. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BS Zoology - BS Progress Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-section">
+                <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=60&h=60&fit=crop" alt="Logo" class="logo">
+                <div class="logo-text">
+                    <h1>BS Progress Hub</h1>
+                    <p>Academic Management System</p>
+                </div>
+            </div>
+            
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="departments.html" class="nav-link"><i class="fas fa-building"></i> Departments</a></li>
+                    <li><a href="outline.html" class="nav-link"><i class="fas fa-book"></i> Subject Outline</a></li>
+                    <li><a href="login.html" class="nav-link btn-login"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+                </ul>
+            </nav>
+            
+            <button class="mobile-menu-btn" onclick="toggleMenu()">☰</button>
+        </div>
+    </header>
+
+    <!-- Department Hero -->
+    <section class="dept-hero-section" style="background-image: url('https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=1920&h=600&fit=crop');">
+        <div class="dept-hero-content">
+            <h1><i class="fas fa-paw"></i> BS Zoology</h1>
+            <p>4 Years Program | 8 Semesters | Animal Behavior, Genetics & Ecology</p>
+            <div class="dept-quick-stats">
+                <div class="qs-item"><i class="fas fa-user-tie"></i> HOD: Dr. Muhammad Ali</div>
+                <div class="qs-item"><i class="fas fa-user-graduate"></i> 100+ Students</div>
+                <div class="qs-item"><i class="fas fa-book"></i> 8 Semesters</div>
+            </div>
+            <a href="login.html" class="btn-hero-login"><i class="fas fa-sign-in-alt"></i> Login to View Details</a>
+        </div>
+    </section>
+
+    <!-- Department Details -->
+    <section class="dept-details-section">
+        <div class="dept-details-container">
+            
+            <!-- About -->
+            <div class="dept-about">
+                <h2><i class="fas fa-info-circle"></i> About Department</h2>
+                <p>The BS Zoology program offers comprehensive study of animal life, from molecular level to ecosystem level. Students learn about animal behavior, genetics, ecology, wildlife conservation, and biochemistry. This 4-year program consists of 8 semesters covering everything from cell biology to wildlife management.</p>
+            </div>
+            
+            <!-- 8 Semesters Overview -->
+            <div class="dept-subjects">
+                <h2><i class="fas fa-calendar-alt"></i> 8 Semesters Overview</h2>
+                <div class="semesters-grid">
+                    <div class="semester-card">
+                        <h4>Semester 1-2</h4>
+                        <p>Biology, Chemistry, Zoology Basics, Cell Biology</p>
+                    </div>
+                    <div class="semester-card">
+                        <h4>Semester 3-4</h4>
+                        <p>Genetics, Biochemistry, Animal Diversity, Physiology</p>
+                    </div>
+                    <div class="semester-card">
+                        <h4>Semester 5-6</h4>
+                        <p>Ecology, Evolution, Animal Behavior, Molecular Biology</p>
+                    </div>
+                    <div class="semester-card">
+                        <h4>Semester 7-8</h4>
+                        <p>Wildlife, Biotechnology, Research Project, Conservation</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Core Subjects -->
+            <div class="dept-subjects">
+                <h2><i class="fas fa-book"></i> Core Subjects</h2>
+                <div class="subjects-grid">
+                    <div class="subject-card">
+                        <i class="fas fa-paw"></i>
+                        <h4>Animal Behavior</h4>
+                        <p>Ethology, Animal Psychology</p>
+                        <span class="credit-hours">4 Credit Hours</span>
+                    </div>
+                    <div class="subject-card">
+                        <i class="fas fa-dna"></i>
+                        <h4>Genetics</h4>
+                        <p>Mendelian, Molecular Genetics</p>
+                        <span class="credit-hours">4 Credit Hours</span>
+                    </div>
+                    <div class="subject-card">
+                        <i class="fas fa-leaf"></i>
+                        <h4>Ecology</h4>
+                        <p>Ecosystems, Biodiversity</p>
+                        <span class="credit-hours">3 Credit Hours</span>
+                    </div>
+                    <div class="subject-card">
+                        <i class="fas fa-flask"></i>
+                        <h4>Biochemistry</h4>
+                        <p>Enzymes, Metabolism</p>
+                        <span class="credit-hours">3 Credit Hours</span>
+                    </div>
+                    <div class="subject-card">
+                        <i class="fas fa-microscope"></i>
+                        <h4>Cell Biology</h4>
+                        <p>Cell Structure, Mitosis</p>
+                        <span class="credit-hours">4 Credit Hours</span>
+                    </div>
+                    <div class="subject-card">
+                        <i class="fas fa-frog"></i>
+                        <h4>Comparative Anatomy</h4>
+                        <p>Animal Morphology</p>
+                        <span class="credit-hours">3 Credit Hours</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Faculty -->
+            <div class="dept-faculty">
+                <h2><i class="fas fa-chalkboard-teacher"></i> Faculty Members</h2>
+                <div class="faculty-grid">
+                    <div class="faculty-card">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop" alt="HOD">
+                        <h4>Dr. Muhammad Ali</h4>
+                        <p>Professor & HOD</p>
+                        <span>PhD Zoology</span>
+                    </div>
+                    <div class="faculty-card">
+                        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=100&h=100&fit=crop" alt="Teacher">
+                        <h4>Dr. Fatima Bibi</h4>
+                        <p>Senior Lecturer</p>
+                        <span>PhD Biochemistry</span>
+                    </div>
+                    <div class="faculty-card">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop" alt="Teacher">
+                        <h4>Dr. Hassan Khan</h4>
+                        <p>Lecturer</p>
+                        <span>PhD Ecology</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Login CTA -->
+            <div class="dept-login-cta">
+                <h3><i class="fas fa-graduation-cap"></i> Are you a Zoology Student?</h3>
+                <p>Login to view your 8 semesters attendance, assignments, and academic performance.</p>
+                <a href="login.html" class="btn-dept-login"><i class="fas fa-sign-in-alt"></i> Login to Zoology Dashboard</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=50&h=50&fit=crop" alt="Logo">
+                    <h3>BS Progress Hub</h3>
+                </div>
+                <p>Academic Management System for BS Programs</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="departments.html"><i class="fas fa-building"></i> Departments</a></li>
+                    <li><a href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <ul>
+                    <li><i class="fas fa-map-marker-alt"></i> Aspire College</li>
+                    <li><i class="fas fa-phone"></i> +92 300 1234567</li>
+                    <li><i class="fas fa-envelope"></i> info@bsprogresshub.edu</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 BS Progress Hub. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
